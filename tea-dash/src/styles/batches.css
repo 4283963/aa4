@@ -1,0 +1,149 @@
+.batches {
+  padding: 0;
+}
+
+.empty-container {
+  background: #fff;
+  border-radius: 12px;
+  padding: 60px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.empty-icon {
+  font-size: 64px;
+  margin-bottom: 16px;
+}
+
+.empty-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.empty-desc {
+  font-size: 14px;
+  color: #999;
+}
+
+.batches-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.batch-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  transition: all 0.2s ease;
+}
+
+.batch-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.batch-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.batch-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+.batch-count {
+  font-size: 14px;
+  color: #666;
+  background: #f5f7fa;
+  padding: 4px 12px;
+  border-radius: 12px;
+}
+
+.batch-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.stat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.stat-label {
+  font-size: 14px;
+  color: #666;
+}
+
+.stat-value {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+.stat-value-good {
+  color: #4CAF50;
+}
+
+.quality-distribution {
+  margin-top: 8px;
+}
+
+.quality-bar {
+  display: flex;
+  height: 8px;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.quality-segment {
+  transition: width 0.3s ease;
+}
+
+.quality-excellent { background-color: #4CAF50; }
+.quality-good { background-color: #8BC34A; }
+.quality-medium { background-color: #FFC107; }
+.quality-poor { background-color: #FF9800; }
+.quality-very-poor { background-color: #F44336; }
+.quality-pending { background-color: #9E9E9E; }
+
+.quality-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 12px;
+  color: #666;
+}
+
+.quality-legend span {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.legend-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+@media (max-width: 768px) {
+  .batches-grid {
+    grid-template-columns: 1fr;
+  }
+}
